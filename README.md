@@ -72,7 +72,6 @@ comercio_al_paso_final/
 │
 ├── main.go
 ├── go.mod
-├── README.md
 │
 ├── models/
 │   └── models.go
